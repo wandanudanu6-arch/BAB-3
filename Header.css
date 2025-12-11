@@ -1,0 +1,24 @@
+/*style the body*/
+body {
+    font-family: arial;
+    margin: 0;
+}
+/*header/logo title */
+.header{
+    padding: 200px;
+    text-align: center;
+    background-image: url("img/gambar.jpg");
+    color: white;
+    font-size: 30px;
+    background-position: center;
+}
+/*page content*/
+.content {
+    padding: 20px;
+    width: 50%;
+}
+.header h1{
+    border: 5px solid #ffff;
+    padding: 5px;
+    width: 40%;
+}
